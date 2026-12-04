@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="referrer" content="no-referrer" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <title>ZenMath · Roadmap Chinh Phục Toán THPTQG (12 Chương)</title>
 
     <!-- Fonts chuẩn Zentask: Plus Jakarta Sans (Heading) + Be Vietnam Pro (Body) + JetBrains Mono (Số liệu) -->
@@ -2971,7 +2971,12 @@
 
                 box.classList.remove('p-6');
                 box.innerHTML = `
-                    <iframe class="w-full h-full" width="420" height="345" src="https://www.youtube.com/embed/${vid}">
+                    <iframe class="w-full h-full border-0"
+                        src="https://www.youtube.com/embed/${vid}"
+                        title="${titleText}"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
                     </iframe>`;
             } else {
                 metaEl.classList.add('hidden');
